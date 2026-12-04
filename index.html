@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>AgOpen Technologies — NVIDIA Inception Deck</title>
+<style>
+@page { size: 1920px 1080px; margin: 0; }
+* { margin:0; padding:0; box-sizing:border-box; }
+:root { --green:#1E3D2B; --green2:#2C5239; --gold:#B8912A; --cream:#F7F5EF; --ink:#1B2A21; --muted:#5E6B62; --line:#DCD6C6; }
+html,body { background:#fff; }
+body { font-family:'Outfit',sans-serif; color:var(--ink); -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.slide { width:1920px; height:1080px; position:relative; overflow:hidden; page-break-after:always; break-after:page; background:var(--cream); padding:110px 140px 100px; }
+.slide:last-child { page-break-after:auto; break-after:auto; }
+.brand { position:absolute; top:56px; left:140px; font-family:'Playfair Display',serif; font-size:26px; color:var(--green); font-weight:600; }
+.pg { position:absolute; bottom:48px; right:140px; font-family:'IBM Plex Mono',monospace; font-size:18px; color:var(--muted); letter-spacing:.12em; }
+.foot { position:absolute; bottom:48px; left:140px; font-family:'IBM Plex Mono',monospace; font-size:16px; color:var(--muted); letter-spacing:.1em; text-transform:uppercase; }
+.eyebrow { font-family:'IBM Plex Mono',monospace; font-size:22px; letter-spacing:.24em; text-transform:uppercase; color:var(--gold); font-weight:500; margin-top:60px; margin-bottom:22px; }
+h1 { font-family:'Playfair Display',serif; font-weight:700; font-size:66px; line-height:1.1; color:var(--green); max-width:1500px; }
+h2 { font-family:'Playfair Display',serif; font-weight:600; font-size:34px; color:var(--green); margin-bottom:14px; line-height:1.2;}
+p, li { font-size:27px; line-height:1.45; color:var(--ink); font-weight:300; }
+.lede { font-size:32px; line-height:1.45; max-width:1350px; margin-top:34px; color:var(--ink); font-weight:300; }
+.muted { color:var(--muted); }
+.rule { width:90px; height:3px; background:var(--gold); margin:30px 0; }
+.tag { display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:16px; letter-spacing:.14em; text-transform:uppercase; padding:6px 12px; border-radius:3px; font-weight:500; }
+.tag.live { background:#E3EDE5; color:var(--green); }
+.tag.plan { background:#F3E9CF; color:#7A5E12; }
+.tag.dev { background:#E9E6DD; color:#4A544D; }
+.cols { display:grid; gap:56px; margin-top:64px; }
+.c3 { grid-template-columns:repeat(3,1fr); }
+.c2 { grid-template-columns:1fr 1fr; }
+.card { border-top:3px solid var(--gold); padding-top:28px; }
+.card p { font-size:25px; }
+/* dark */
+.dark { background:var(--green); color:#F7F5EF; }
+.dark h1 { color:#F7F5EF; }
+.dark p { color:rgba(247,245,239,.86); }
+.bgimg { position:absolute; inset:0; background-size:cover; background-position:center; }
+.shade { position:absolute; inset:0; }
+.z { position:relative; z-index:2; }
+</style></head><body>
+
+<!-- 1 TITLE -->
+<section class="slide dark">
+  <div class="bgimg" style="background-image:url('img/ranch_pens.jpg'); background-position:center 55%;"></div>
+  <div class="shade" style="background:linear-gradient(90deg, rgba(20,42,29,.94) 0%, rgba(20,42,29,.82) 45%, rgba(20,42,29,.35) 100%);"></div>
+  <div class="z" style="height:100%; display:flex; flex-direction:column; justify-content:space-between;">
+    <div>
+      <div style="font-family:'Playfair Display',serif; font-size:44px; color:var(--gold); font-weight:600;">AgOpen Technologies</div>
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.3em; color:rgba(247,245,239,.7); margin-top:10px;">NVIDIA INCEPTION APPLICATION · DECEMBER 2026</div>
+    </div>
+    <div>
+      <h1 style="font-size:88px; max-width:1150px;">Verified identity and weight for every head of cattle.</h1>
+      <p style="font-size:32px; margin-top:34px; max-width:1050px;">Computer vision that estimates live weight from imagery and ties it to the animal's identity, built for the U.S. cattle industry.</p>
+    </div>
+    <div style="border-top:1px solid rgba(184,145,42,.5); padding-top:28px; display:flex; gap:60px; align-items:baseline;">
+      <p style="font-size:26px; color:#F7F5EF; font-weight:500;">Ricky Piggott, Sole Founder</p>
+      <p style="font-family:'IBM Plex Mono',monospace; font-size:21px; color:var(--gold);">ricky@agopentech.com · agopentech.com</p>
+      <p style="font-size:21px; margin-left:auto;">AgOpen Technologies, Inc. · Delaware C-Corp</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 PROBLEM -->
+<section class="slide">
+  <div class="brand">AgOpen Technologies</div>
+  <div class="eyebrow">The problem</div>
+  <h1>Cattle is a major asset with no verifiable identity.</h1>
+  <p class="lede">Cattle is one of the largest asset classes in U.S. agriculture, and it still trades on paper and trust. At the point of sale, nobody can independently verify what an animal is or what it weighs.</p>
+  <div class="cols c3" style="margin-top:80px;">
+    <div class="card"><h2>Buyers and sellers</h2><p class="muted">Price cattle on weight and identity that no one can independently verify at the point of sale.</p></div>
+    <div class="card"><h2>Lenders</h2><p class="muted">Lend against cattle collateral they cannot independently verify.</p></div>
+    <div class="card"><h2>Insurers</h2><p class="muted">Write policies on animals with no independent record of identity or weight.</p></div>
+  </div>
+  <div class="foot">Every transaction, loan and policy carries that risk</div>
+  <div class="pg">02 / 09</div>
+</section>
+
+<!-- 3 SOLUTION -->
+<section class="slide" style="padding-right:0;">
+  <div class="brand">AgOpen Technologies</div>
+  <div style="display:grid; grid-template-columns: 1fr 640px; gap:80px; height:100%;">
+    <div>
+      <div class="eyebrow">The solution</div>
+      <h1 style="font-size:60px;">One verified record per animal: identity and weight.</h1>
+      <div style="margin-top:56px; display:flex; flex-direction:column; gap:40px;">
+        <div style="display:grid; grid-template-columns:60px 1fr; gap:8px;"><div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:24px; padding-top:4px;">01</div>
+          <div><h2>Weight from computer vision <span class="tag live" style="vertical-align:middle; margin-left:10px;">Data captured</span></h2><p class="muted">Cattle imagery regressed to live weight against certified-scale ground truth.</p></div></div>
+        <div style="display:grid; grid-template-columns:60px 1fr; gap:8px;"><div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:24px; padding-top:4px;">02</div>
+          <div><h2>Identity from tags and facial match <span class="tag dev" style="vertical-align:middle; margin-left:10px;">Patent pending</span></h2><p class="muted">Three-factor animal identity (tag, bolus, facial match). Facial match is in development; operations use standard 840 EID tags today.</p></div></div>
+        <div style="display:grid; grid-template-columns:60px 1fr; gap:8px;"><div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:24px; padding-top:4px;">03</div>
+          <div><h2>Aerial verification by drone <span class="tag plan" style="vertical-align:middle; margin-left:10px;">In development</span></h2><p class="muted">Count and weigh cattle in the pasture, so lenders and insurers can verify collateral without running cattle through a chute.</p></div></div>
+      </div>
+    </div>
+    <div style="position:relative; margin:-110px 0 -100px 0;">
+      <div class="bgimg" style="background-image:url('img/drone_cattle.jpg'); background-position:40% center;"></div>
+    </div>
+  </div>
+  <div class="pg" style="color:#fff; z-index:3;">03 / 09</div>
+</section>
+
+<!-- 4 BUILT -->
+<section class="slide">
+  <div class="brand">AgOpen Technologies</div>
+  <div class="eyebrow">What's built and in use</div>
+  <h1>The data is captured. The software is in daily use.</h1>
+  <div style="display:grid; grid-template-columns: 640px 1fr; gap:90px; margin-top:64px; align-items:start;">
+    <div style="background:var(--green); color:#F7F5EF; border-radius:6px; padding:52px 56px;">
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.2em; color:var(--gold);">TRAINING WEEKLY</div>
+      <div style="font-family:'Playfair Display',serif; font-size:54px; font-weight:700; line-height:1.12; margin-top:22px;">Drone data &amp; computer vision</div>
+      <div style="height:1px; background:rgba(184,145,42,.5); margin:34px 0;"></div>
+      <p style="font-size:23px; color:rgba(247,245,239,.86);">AgOpen's in-house computer-vision model estimates cattle weight from drone imagery, and it's retrained weekly as new pasture and chute data comes in.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:34px; padding-top:6px;">
+      <div style="border-bottom:1px solid var(--line); padding-bottom:30px;"><span class="tag live">Captured</span><h2 style="margin-top:14px;">Drone video of cattle</h2><p class="muted">Aerial footage is already captured and ready for the weight-estimation model.</p></div>
+      <div style="border-bottom:1px solid var(--line); padding-bottom:30px;"><span class="tag live">Daily use</span><h2 style="margin-top:14px;">AgOpen Cattle Books</h2><p class="muted">Ranch management software in daily use on 7-G Ranch, a partner/pilot ranch (not owned by AgOpen).</p></div>
+      <div><span class="tag plan">Pilot</span><h2 style="margin-top:14px;">AgOpen Cattle Exchange</h2><p class="muted">Pilot site, not live sales. Instant settlement runs in a sandbox.</p></div>
+    </div>
+  </div>
+  <div class="foot">Provisional patent filed June 2026</div>
+  <div class="pg">04 / 09</div>
+</section>
+
+<!-- 5 WHY NVIDIA -->
+<section class="slide">
+  <div class="brand">AgOpen Technologies</div>
+  <div class="eyebrow">Why NVIDIA</div>
+  <h1>The drone video is captured. The weight model needs GPU time to finish training.</h1>
+  <div class="cols c3" style="margin-top:70px; gap:48px;">
+    <div class="card"><div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:20px; letter-spacing:.16em;">STEP 1 · TRAIN</div><h2 style="margin-top:14px;">GPU credits for training</h2><p class="muted">Finish training the computer-vision weight-estimation model on the captured dataset, then retrain as capture volume grows.</p></div>
+    <div class="card"><div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:20px; letter-spacing:.16em;">STEP 2 · OPTIMIZE</div><h2 style="margin-top:14px;">TensorRT for the edge</h2><p class="muted">Optimize the trained model for edge deployment, and add RGB-D and the facial-match model in larger training runs.</p></div>
+    <div class="card"><div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:20px; letter-spacing:.16em;">STEP 3 · DEPLOY</div><h2 style="margin-top:14px;">Jetson edge inference</h2><p class="muted">NVIDIA Jetson Orin Nano for on-drone and on-chute inference, with in-house, on-prem inference for the pilot site and ranch software.</p></div>
+  </div>
+  <div style="margin-top:70px; background:#EFEBE0; border-radius:6px; padding:34px 44px; display:flex; gap:40px; align-items:center;">
+    <div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.18em; color:var(--green); white-space:nowrap; font-weight:500;">FROM INCEPTION</div>
+    <p style="font-size:25px;">Cloud GPU credits for training, preferred pricing on Jetson and GPUs before our hardware purchase, and DLI training on TensorRT and Jetson deployment.</p>
+  </div>
+  <div class="pg">05 / 09</div>
+</section>
+
+<!-- 6 ROADMAP + HARDWARE -->
+<section class="slide">
+  <div class="brand">AgOpen Technologies</div>
+  <div class="eyebrow">Technical roadmap and hardware path</div>
+  <h1>From captured data to inference at the edge.</h1>
+  <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap:0; margin-top:70px; position:relative;">
+    <div style="position:absolute; top:13px; left:0; right:0; height:2px; background:var(--line);"></div>
+    <div style="padding-right:50px; position:relative;"><div style="width:28px;height:28px;border-radius:50%;background:var(--green);"></div><div class="tag live" style="margin-top:22px;">Done</div><h2 style="margin-top:14px;">Data captured</h2><p class="muted" style="font-size:24px;">Chute data and drone video of cattle captured.</p></div>
+    <div style="padding-right:50px; position:relative;"><div style="width:28px;height:28px;border-radius:50%;background:var(--gold);"></div><div class="tag plan" style="margin-top:22px;">Next · needs GPU</div><h2 style="margin-top:14px;">Train the weight model</h2><p class="muted" style="font-size:24px;">Production training on GPU. Then RGB to RGB-D and the facial-match model.</p></div>
+    <div style="position:relative;"><div style="width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--gold);"></div><div class="tag dev" style="margin-top:22px;">Planned</div><h2 style="margin-top:14px;">Edge inference</h2><p class="muted" style="font-size:24px;">TensorRT-optimized model on NVIDIA Jetson, on the drone and at the chute.</p></div>
+  </div>
+  <div style="margin-top:70px;">
+    <div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.2em; color:var(--muted); margin-bottom:16px;">PLANNED DRONE SENSOR STACK</div>
+    <table style="width:100%; border-collapse:collapse; font-size:25px;">
+      <tr style="border-top:2px solid var(--green);"><td style="padding:18px 0; font-weight:500; width:34%;">Sony RGB camera</td><td class="muted" style="font-weight:300;">RGB imagery</td><td style="text-align:right;"><span class="tag plan">Planned · not yet purchased</span></td></tr>
+      <tr style="border-top:1px solid var(--line);"><td style="padding:18px 0; font-weight:500;">Ouster LiDAR</td><td class="muted" style="font-weight:300;">LiDAR depth</td><td style="text-align:right;"><span class="tag plan">Planned · not yet purchased</span></td></tr>
+      <tr style="border-top:1px solid var(--line); border-bottom:1px solid var(--line);"><td style="padding:18px 0; font-weight:500;">NVIDIA Jetson Orin Nano</td><td class="muted" style="font-weight:300;">On-board edge inference</td><td style="text-align:right;"><span class="tag plan">Planned · not yet purchased</span></td></tr>
+    </table>
+  </div>
+  <div class="pg">06 / 09</div>
+</section>
+
+<!-- 7 MARKET -->
+<section class="slide" style="padding-left:0;">
+  <div style="display:grid; grid-template-columns: 600px 1fr; gap:110px; height:100%;">
+    <div style="position:relative; margin:-110px 0 -100px 0;">
+      <div class="bgimg" style="background-image:url('img/pasture.jpg'); background-position:30% center;"></div>
+    </div>
+    <div style="padding-right:0;">
+      <div class="eyebrow">Market</div>
+      <h1 style="font-size:60px;">Agriculture first. Financial services next.</h1>
+      <div style="margin-top:56px; display:flex; flex-direction:column; gap:44px;">
+        <div class="card"><div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.18em; color:var(--gold);">PRIMARY · AGRICULTURE</div><h2 style="margin-top:12px;">U.S. commercial cattle</h2><p class="muted">Ranchers, feedyards and cattle buyers who need verified weight and identity at the point of sale.</p></div>
+        <div class="card"><div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.18em; color:var(--gold);">SECONDARY · FINANCIAL SERVICES</div><h2 style="margin-top:12px;">Lenders and insurers</h2><p class="muted">Field verification of cattle collateral and insured animals, without running cattle through a chute.</p></div>
+        <div style="border-top:1px solid var(--line); padding-top:26px;"><p style="font-size:25px;"><b style="font-weight:600;">Model:</b> <span class="muted">paid per verified head, through verification fees, per-head drone reports (planned) and Cattle Books subscriptions.</span></p></div>
+      </div>
+    </div>
+  </div>
+  <div class="brand" style="left:740px;">AgOpen Technologies</div>
+  <div class="pg">07 / 09</div>
+</section>
+
+<!-- 8 STAGE + FOUNDER -->
+<section class="slide">
+  <div class="brand">AgOpen Technologies</div>
+  <div class="eyebrow">Stage and founder</div>
+  <h1>Pre-seed, bootstrapped, and run by a working cattleman.</h1>
+  <div style="display:grid; grid-template-columns: 1.3fr 1fr; gap:90px; margin-top:64px;">
+    <div>
+      <table style="width:100%; border-collapse:collapse; font-size:26px;">
+        <tr style="border-top:2px solid var(--green);"><td class="muted" style="padding:20px 0; width:30%; font-weight:300;">Stage</td><td style="font-weight:500;">Pre-seed</td></tr>
+        <tr style="border-top:1px solid var(--line);"><td class="muted" style="padding:20px 0; font-weight:300;">Funding</td><td style="font-weight:500;">Bootstrapped · $0 raised to date</td></tr>
+        <tr style="border-top:1px solid var(--line);"><td class="muted" style="padding:20px 0; font-weight:300;">Credits</td><td style="font-weight:400;">Received $1,000 in AWS Activate credits, used for GPU model training.</td></tr>
+        <tr style="border-top:1px solid var(--line);"><td class="muted" style="padding:20px 0; font-weight:300;">Entity</td><td style="font-weight:500;">AgOpen Technologies, Inc., Delaware C-Corp</td></tr>
+        <tr style="border-top:1px solid var(--line);"><td class="muted" style="padding:20px 0; font-weight:300;">Incorporated</td><td style="font-weight:500;">November 4, 2026</td></tr>
+        <tr style="border-top:1px solid var(--line);"><td class="muted" style="padding:20px 0; font-weight:300;">Headquarters</td><td style="font-weight:500;">Antlers, Oklahoma</td></tr>
+        <tr style="border-top:1px solid var(--line);"><td class="muted" style="padding:20px 0; font-weight:300;">Industry</td><td style="font-weight:500;">Agriculture (primary) · Financial Services (secondary)</td></tr>
+        <tr style="border-top:1px solid var(--line); border-bottom:1px solid var(--line);"><td class="muted" style="padding:20px 0; font-weight:300;">Team</td><td style="font-weight:500;">1, sole founder</td></tr>
+      </table>
+    </div>
+    <div style="display:grid; grid-template-columns: 230px 1fr; gap:44px; align-items:start;">
+      <div style="width:230px; height:280px; border-radius:4px; background:url('img/ricky.jpg') center 22%/cover; border:1px solid rgba(184,145,42,.5);"></div>
+      <div>
+        <h2 style="font-size:40px; margin-bottom:6px;">Ricky Piggott</h2>
+        <div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.16em; color:var(--gold);">SOLE FOUNDER &amp; CEO</div>
+        <p class="muted" style="margin-top:24px; font-size:25px;">Lifelong cattleman, rancher and horseman. Self-taught ML and software engineer who built the computer-vision pipeline, the Exchange pilot site and Cattle Books himself.</p>
+      </div>
+    </div>
+  </div>
+  <div class="pg">08 / 09</div>
+</section>
+
+<!-- 9 CONTACT -->
+<section class="slide dark">
+  <div class="bgimg" style="background-image:url('img/pasture.jpg'); background-position:center 60%;"></div>
+  <div class="shade" style="background:linear-gradient(90deg, rgba(20,42,29,.95) 0%, rgba(20,42,29,.85) 50%, rgba(20,42,29,.45) 100%);"></div>
+  <div class="z" style="height:100%; display:flex; flex-direction:column; justify-content:center;">
+    <div style="font-family:'IBM Plex Mono',monospace; font-size:22px; letter-spacing:.24em; color:var(--gold);">CONTACT</div>
+    <h1 style="font-size:84px; margin-top:24px;">Ricky Piggott</h1>
+    <p style="font-size:30px; margin-top:12px;">Sole Founder &amp; CEO, AgOpen Technologies, Inc.</p>
+    <div style="width:90px; height:3px; background:var(--gold); margin:48px 0;"></div>
+    <p style="font-family:'IBM Plex Mono',monospace; font-size:34px; color:#F7F5EF;">ricky@agopentech.com</p>
+    <p style="font-family:'IBM Plex Mono',monospace; font-size:34px; color:#F7F5EF; margin-top:14px;">agopentech.com</p>
+    <p style="font-size:24px; margin-top:60px;">Delaware C-Corp · Antlers, Oklahoma · Pre-seed, bootstrapped</p>
+  </div>
+</section>
+
+</body></html>
