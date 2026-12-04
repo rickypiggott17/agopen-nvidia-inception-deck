@@ -71,7 +71,7 @@ p, li { font-size:27px; line-height:1.45; color:var(--ink); font-weight:300; }
     <div class="card"><h2>Insurers</h2><p class="muted">Write policies on animals with no independent record of identity or weight.</p></div>
   </div>
   <div class="foot">Every transaction, loan and policy carries that risk</div>
-  <div class="pg">02 / 09</div>
+  <div class="pg">02 / 10</div>
 </section>
 
 <!-- 3 SOLUTION -->
@@ -94,7 +94,7 @@ p, li { font-size:27px; line-height:1.45; color:var(--ink); font-weight:300; }
       <div class="bgimg" style="background-image:url('img/drone_cattle.jpg'); background-position:40% center;"></div>
     </div>
   </div>
-  <div class="pg" style="color:#fff; z-index:3;">03 / 09</div>
+  <div class="pg" style="color:#fff; z-index:3;">03 / 10</div>
 </section>
 
 <!-- 4 BUILT -->
@@ -116,7 +116,7 @@ p, li { font-size:27px; line-height:1.45; color:var(--ink); font-weight:300; }
     </div>
   </div>
   <div class="foot">Provisional patent filed June 2026</div>
-  <div class="pg">04 / 09</div>
+  <div class="pg">04 / 10</div>
 </section>
 
 <!-- 5 WHY NVIDIA -->
@@ -133,7 +133,7 @@ p, li { font-size:27px; line-height:1.45; color:var(--ink); font-weight:300; }
     <div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.18em; color:var(--green); white-space:nowrap; font-weight:500;">FROM INCEPTION</div>
     <p style="font-size:25px;">Cloud GPU credits for training, preferred pricing on Jetson and GPUs before our hardware purchase, and DLI training on TensorRT and Jetson deployment.</p>
   </div>
-  <div class="pg">05 / 09</div>
+  <div class="pg">05 / 10</div>
 </section>
 
 <!-- 6 ROADMAP + HARDWARE -->
@@ -155,10 +155,60 @@ p, li { font-size:27px; line-height:1.45; color:var(--ink); font-weight:300; }
       <tr style="border-top:1px solid var(--line); border-bottom:1px solid var(--line);"><td style="padding:18px 0; font-weight:500;">NVIDIA Jetson Orin Nano</td><td class="muted" style="font-weight:300;">On-board edge inference</td><td style="text-align:right;"><span class="tag plan">Planned · not yet purchased</span></td></tr>
     </table>
   </div>
-  <div class="pg">06 / 09</div>
+  <div class="pg">06 / 10</div>
 </section>
 
-<!-- 7 MARKET -->
+
+<!-- 7 ARCHITECTURE -->
+<section class="slide">
+  <div class="brand">AgOpen Technologies</div>
+  <div class="eyebrow">Edge to on-prem</div>
+  <h1>Edge to on-prem, connected by satellite.</h1>
+  <div class="cols c3" style="margin-top:56px; gap:48px;">
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+        <div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:20px; letter-spacing:.16em;">01 · FIELD</div>
+        <span class="tag plan">Planned</span>
+      </div>
+      <h2 style="margin-top:14px;">In the field</h2>
+      <p class="muted">On the drone and at the chute, an NVIDIA Jetson fuses camera and Ouster LiDAR and runs a TensorRT-optimized model. Real-time weight and ID inference, and it works offline.</p>
+    </div>
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+        <div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:20px; letter-spacing:.16em;">02 · UPLINK</div>
+        <span class="tag plan">Planned</span>
+      </div>
+      <h2 style="margin-top:14px;">Starlink uplink</h2>
+      <p class="muted">An AgOpen drone pilot flies the pasture, clips the video and Ouster LiDAR scans to cattle only, and sends them over Starlink to AgOpen's on-prem GPU stack.</p>
+    </div>
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+        <div style="font-family:'IBM Plex Mono',monospace; color:var(--gold); font-size:20px; letter-spacing:.16em;">03 · ON-PREM</div>
+        <span class="tag plan">Planned</span>
+      </div>
+      <h2 style="margin-top:14px;">On-prem GPU stack</h2>
+      <p class="muted">AgOpen's on-prem GPU stack runs the heavier weight model, facial match and verification of edge results, plus weekly retraining. Updated models are pushed back to the Jetsons.</p>
+    </div>
+  </div>
+  <div style="margin-top:44px; background:#EFEBE0; border-radius:6px; padding:28px 44px; display:grid; grid-template-columns:1fr 1fr; gap:56px;">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.18em; color:var(--green); font-weight:500;">EDGE MODE</div>
+      <p style="font-size:24px; margin-top:14px;">The TensorRT model on the Jetson computes weights on the fly at the drone or chute, for lender collateral checks and insurance records. Fast, and it works offline.</p>
+    </div>
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:18px; letter-spacing:.18em; color:var(--green); font-weight:500;">SALE MODE</div>
+      <p style="font-size:24px; margin-top:14px;">When weights set a sale price, cattle-only scans are sent over Starlink, and the full model on AgOpen's on-prem GPU stack gives the&nbsp;weight&nbsp;of&nbsp;record.</p>
+    </div>
+  </div>
+  <div style="margin-top:22px; display:flex; align-items:center; gap:16px;">
+    <span class="tag plan">Future</span>
+    <p class="muted" style="font-size:22px;">Fully autonomous drones fly each ranch's surveyed route, then land at the nearest charging station, where Starlink uplinks each ranch's scans to the on-prem GPU stack. Possible today under an FAA waiver; at scale once Part 108 is final.</p>
+  </div>
+  <div class="foot">Planned architecture · not yet deployed</div>
+  <div class="pg">07 / 10</div>
+</section>
+
+<!-- 8 MARKET -->
 <section class="slide" style="padding-left:0;">
   <div style="display:grid; grid-template-columns: 600px 1fr; gap:110px; height:100%;">
     <div style="position:relative; margin:-110px 0 -100px 0;">
@@ -175,10 +225,10 @@ p, li { font-size:27px; line-height:1.45; color:var(--ink); font-weight:300; }
     </div>
   </div>
   <div class="brand" style="left:740px;">AgOpen Technologies</div>
-  <div class="pg">07 / 09</div>
+  <div class="pg">08 / 10</div>
 </section>
 
-<!-- 8 STAGE + FOUNDER -->
+<!-- 9 STAGE + FOUNDER -->
 <section class="slide">
   <div class="brand">AgOpen Technologies</div>
   <div class="eyebrow">Stage and founder</div>
@@ -205,10 +255,10 @@ p, li { font-size:27px; line-height:1.45; color:var(--ink); font-weight:300; }
       </div>
     </div>
   </div>
-  <div class="pg">08 / 09</div>
+  <div class="pg">09 / 10</div>
 </section>
 
-<!-- 9 CONTACT -->
+<!-- 10 CONTACT -->
 <section class="slide dark">
   <div class="bgimg" style="background-image:url('img/pasture.jpg'); background-position:center 60%;"></div>
   <div class="shade" style="background:linear-gradient(90deg, rgba(20,42,29,.95) 0%, rgba(20,42,29,.85) 50%, rgba(20,42,29,.45) 100%);"></div>
